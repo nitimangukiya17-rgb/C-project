@@ -1,2 +1,2 @@
-# C-project
+# C++-project
 Automated Shopping Billing System
